@@ -66,7 +66,7 @@ return(area)}
 #' volume1 <- vrectangle(5,2,4);
 #' volume2 <- vrectangle(8,3,1);
 #' @export
-vrrectangle<-function(l,w,h)
+vrectangle<-function(l,w,h)
 {volume<-l*w*h
 return(volume)}
 
